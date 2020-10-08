@@ -41,6 +41,12 @@ The Atari800MacX can be downloaded from http://www.atarimac.com/atari800macx.php
 
 ![image](uploads/74f681f29017de223a2fa9aa59ebfd46/image.png)
 
+
+# Usefull tools:
+
+https://www.atarimax.com/jindroush.atari.org/asoft.html
+
+
 <!-- vim: set wrap tabstop=8 shiftwidth=3 softtabstop=3 expandtab : -->
 <!-- vim: set textwidth=0 filetype=markdown foldmethod=marker : -->
 <!-- vim: set spell spelllang=en_gb fileencoding=utf-8 : -->
