@@ -32,3 +32,4 @@ The clock module is optional for the 6502 project but it does enable single step
 
 https://www.youtube.com/watch?v=HyznrdDSSGM
 
+vintage-computing  palnet  stem  programming  computing  computer-hardware  computer-science  vintagecomputing  computerhardware  computerscience
