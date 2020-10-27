@@ -30,5 +30,5 @@ Attach to the breadboard.</center>
 
 The clock module is optional for the 6502 project but it does enable single step debugging. Or better: single clock cycle debugging. Which is more than unique and something I don't want to miss out on.
 
-https://www.youtube.com/watch?v=HyznrdDSSGM![3.jpeg](https://files.peakd.com/file/peakd-hive/krischik/hW1RBMzq-3.jpeg)
+https://www.youtube.com/watch?v=HyznrdDSSGM
 
