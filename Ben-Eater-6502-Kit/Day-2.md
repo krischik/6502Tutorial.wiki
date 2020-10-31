@@ -40,3 +40,5 @@ A close up.</center>
 That was quick and very easy. Just the brown connector isn't perfect.
 
 vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
+
+#VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
