@@ -1,4 +1,4 @@
-# Ben Eater 6502 Kit — Day 4
+# Ben Eater 6502 Kit — Day 4 – Switch De-bouncing
 
 We have two clocks, now we need a way to switch between the two. Switches are not as often debounced as buttons but in this case it needs to be done. Ben Eater explains in the video why.
 
@@ -24,6 +24,6 @@ https://www.youtube.com/watch?v=WCwJNnx36Rk
 ![2 Kopie.jpeg](https://files.steempeak.com/file/steempeak/krischik/eTPEKtIi-220Kopie.jpeg)
 ![3 Kopie.jpeg](https://files.steempeak.com/file/steempeak/krischik/X4KA65gJ-320Kopie.jpeg)
 
-vintage-computing  palnet  stem  programming  computing  computer-hardware  computer-science  vintagecomputing  computerhardware  computerscience
+vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
 
 #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing

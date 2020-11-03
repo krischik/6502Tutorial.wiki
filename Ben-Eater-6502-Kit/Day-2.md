@@ -1,4 +1,4 @@
-#Ben Eater 6502 Kit — Day 2
+# Ben Eater 6502 Kit — Day 2 – A clock module
 
 ![8.jpeg](https://files.peakd.com/file/peakd-hive/krischik/MLiatiAj-8.jpeg)
 
