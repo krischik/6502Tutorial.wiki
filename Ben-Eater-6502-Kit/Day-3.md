@@ -1,4 +1,4 @@
-#Ben Eater 6502 Kit — Day 3
+# Ben Eater 6502 Kit — Day 3 – Push Button De-bouncer
 
 ![4.jpeg](https://files.steempeak.com/file/steempeak/krischik/xEa5WeQN-4.jpeg)
 
@@ -20,7 +20,7 @@ At this stage one can test the de-bouncer. However, the Reset and Control Voltag
 <center>![5.jpeg](https://files.steempeak.com/file/steempeak/krischik/CvyQMAXM-5.jpeg)
 All pins connected</center>
 
-I moved the potentiometer more to the middle. I might glue it down with a not quite permanent glue because the connection is quite flimsy. 
+I moved the potentiometer more to the middle. I might glue it down with a not quite permanent glue because the connection is quite flimsy.
 
 <center>![6.jpeg](https://files.steempeak.com/file/steempeak/krischik/gV7VRqbw-6.jpeg)
 Function test</center>
@@ -29,6 +29,6 @@ Everything works. Of course without Oscilloscope I can't check if the signal is 
 
 https://www.youtube.com/watch?v=81BgFhm2vz8
 
-vintage-computing  palnet  stem  programming  computing  computer-hardware  computer-science  vintagecomputing  computerhardware  computerscience
+vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
 
 #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing

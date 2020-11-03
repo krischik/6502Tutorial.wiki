@@ -1,4 +1,4 @@
-# Ben Eater 6502 Kit — Day 5
+# Ben Eater 6502 Kit — Day 5 – Finishing the clock module
 
 ![9.jpeg](https://files.steempeak.com/file/steempeak/krischik/j5jsKlxX-9.jpeg)
 
@@ -25,7 +25,7 @@ Everything seems to work. As in the original video I attached the LED without a 
 <center>![4.jpeg](https://files.steempeak.com/file/steempeak/krischik/3m2cmYCX-4.jpeg)
 Now with a resistor for the blue LED</center>
 
-I decided to add a 220Ω resistor to the blue LED like the yellow LED. Even with about ≈300Ω the blue LED is brighter than the yellow LED. 
+I decided to add a 220Ω resistor to the blue LED like the yellow LED. Even with about ≈300Ω the blue LED is brighter than the yellow LED.
 
 <center>![5.jpeg](https://files.steempeak.com/file/steempeak/krischik/1si9nnGZ-5.jpeg)
 Testing manual clock off</center>
@@ -51,6 +51,6 @@ The LEDs from left to right:
 
 https://www.youtube.com/watch?v=SmQ5K7UQPMM
 
-vintage-computing  palnet  stem  programming  computing  computer-hardware  computer-science  vintagecomputing  computerhardware  computerscience
+vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
 
 #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing

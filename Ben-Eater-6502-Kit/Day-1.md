@@ -1,4 +1,4 @@
-# Ben Eater 6502 Kit — Day 1
+# Ben Eater 6502 Kit — Day 1 – Day one of my journey with the Ben Eater 6502 Kit
 
 <center>![1.jpeg](https://files.peakd.com/file/peakd-hive/krischik/8WjZjz5i-1.jpeg)</center>
 
@@ -32,6 +32,6 @@ The clock module is optional for the 6502 project but it does enable single step
 
 https://www.youtube.com/watch?v=HyznrdDSSGM
 
-vintage-computing  palnet  stem  programming  computing  computer-hardware  computer-science  vintagecomputing  computerhardware  computerscience
+vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
 
 #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
