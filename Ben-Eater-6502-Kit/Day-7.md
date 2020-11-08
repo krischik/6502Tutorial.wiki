@@ -171,6 +171,8 @@ Monitor output.</center>
 
 I suspect the failing the power supply fried then chip. It behaves now very strangely.
 
+You find the full source code with makefiles, project files and everything on GitLab: [6502Tutorial — Arduino/Monitor](https://gitlab.com/krischik/6502Tutorial/-/tree/develop/Arduino/Monitor)
+
 vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
 
 #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
