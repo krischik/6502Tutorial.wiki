@@ -1,6 +1,8 @@
-# Ben Eater 6502 Kit — Day 7 – CPU Monitor programm
+# Ben Eater 6502 Kit — Day 7 – CPU Monitor program
 
-One of the advantages of the WDC60C02 is it's fully static design. This makes it possible to stop the CPU clock at any time without the CPU loosing it's status. You can then restart the clock and the CPU continues where it left off. This enables us to monitor the CPU execution using and Arduino Mega 2560.
+One of the advantages of the WD![2.jpeg](https://files.steempeak.com/file/steempeak/krischik/Xs2nOi7k-2.jpeg)
+
+One of the advantages of the WDC60C02 is the fully static design. This makes it possible to stop the CPU clock at any time without the CPU loosing its status. You can then restart the clock and the CPU continues where it left off. This enables us to monitor the CPU execution using and Arduino Mega 2560.
 
 Which is his own 8 bit computer with 256kb flash memory but only 8kb of RAM. And an almost endless row of I/O ports. Enough to monitor both the address bus and the data bus of the 65C02.
 
@@ -8,7 +10,7 @@ The Arduino is programmed in C++ and Ben Eater show a very simple monitor progra
 
 Of course since it's C++ I could not help but encapsulating some of the logic inside a class. That C++ doesn't have the variable length array (VLA) feature from C is a bit of a disappointment.
 
-Anyway, here the improved and potentially over engineered version of the monitor application.
+Anyway, the the improved and potentially over engineered version of the monitor application.
 
 ```cpp
 /**
@@ -161,6 +163,15 @@ static void On_Clock ()
     return;
 } // On_Clock
 ```
+
+However there were some bad news here. The CPU is actually dead as the output look like this:
+
+<center>![Screenshot at Nov 05 175812.png](https://files.steempeak.com/file/steempeak/krischik/9T0fXyP4-Screenshot20at20Nov20052017-58-12.png)
+Monitor output.</center>
+
+I suspect the failing the power supply fried then chip. It behaves now very strangely.
+
+vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
 
 #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
 
