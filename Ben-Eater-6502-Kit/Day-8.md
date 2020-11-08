@@ -61,6 +61,10 @@ vintage-computing palnet stem programming computing computer-hardware computer-s
 
 #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
 
+-----
+
+You find the full source code with makefiles, project files and everything on GitLab: [6502Tutorial — Tools/Create_NOP](https://gitlab.com/krischik/6502Tutorial/-/tree/develop/Tools/Create_NOP)
+
 vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab :
 vim: set textwidth=0 filetype=markdown foldmethod=marker spell :
 vim: set spell spelllang=en_gb :
