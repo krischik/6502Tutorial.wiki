@@ -12,6 +12,7 @@ Welcome to the 6502Tutorial wiki!
   - [Day 7 – CPU Monitor program](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-7)
   - [Day 8 – Create a ROM with only NOP operations](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-8)
   - [Day 9 – Start CPU](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-9)
+  - [Day 10 – Attach ROM to CPU](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-10)
 * [Atari 8bit](Atari 8bit)
   - TBA
 
