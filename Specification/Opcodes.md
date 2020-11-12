@@ -1,10 +1,20 @@
 
+|	 | Available on       |
+|--------|--------------------|
+| 6502	 | 6502		      |
+| 60C02  | 6502, 60C02	      |
+| only C | 60C02	      |
+| 65816  | 6502, 60C02, 65816 |
+
 
 |mnemonic |Alias | Description						|Flags affected | CPU	|
 |---------|------|------------------------------------------------------|---------------|-------|
+  PER	  |	 |Push Effective PC Relative Indirect Address		|none		| 6502	|
 | ADC	  |	 |Add With Carry					|n,v,z,c	| 6502	|
 | AND	  |	 |AND Accumulator With Memory				|n,z		| 6502	|
-| ASL	  |	 |Accumulator or Memory Shift Left			|n,z,c		| 6502	|
+| ASL	  |ASL A |Accumulator or Memory Shift Left			|n,z,c		| 6502	|
+| BBR	  |	 |Branch on Bit in zero page Reset			|		| only C| 
+| BBS	  |	 |Branch on Bit in zero page Set			|		| only C| 
 | BCC	  |BLT	 |Branch if Carry Clear					|none		| 6502	|
 | BCS	  |BGE	 |Branch if Carry Set					|none		| 6502	|
 | BEQ	  |	 |Branch if Equal					|none		| 6502	|
@@ -25,11 +35,13 @@
 | COP	  |	 |Co-Processor Enable					|d,i		| 6502	|
 | CPX	  |	 |Compare Index Register X with Memory			|n,z,c		| 6502	|
 | CPY	  |	 |Compare Index Register Y with Memory			|n,z,c		| 6502	|
-| DEC	  |DEC A |Decrement						|n,z		| 6502	|
+| DEA	  |DEC A |Decrement Accumulator					|n,z		| 65C02	|
+| DEC	  |	 |Decrement						|n,z		| 6502	|
 | DEX	  |	 |Decrement Index Register X				|n,z		| 6502	|
 | DEY	  |	 |Decrement Index Register Y				|n,z		| 6502	|
 | EOR	  |	 |Exclusive-OR Accumulator with Memory			|n,z		| 6502	|
-| INC	  |INC A |Increment						|n,z		| 6502	|
+| INA	  |INC A |Increment Accumulator					|n,z		| 65C02	|
+| INC	  |	 |Increment						|n,z		| 6502	|
 | INX	  |	 |Increment Index Register X				|n,z		| 6502	|
 | INY	  |	 |Increment Index Register Y				|n,z		| 6502	|
 | JMP	  |JML	 |Jump							|none		| 6502	|
@@ -37,14 +49,13 @@
 | LDA	  |	 |Load Accumulator from Memory				|n,z		| 6502	|
 | LDX	  |	 |Load Index Register X from Memory			|n,z		| 6502	|
 | LDY	  |	 |Load Index Register Y from Memory			|n,z		| 6502	|
-| LSR	  |	 |Logical Shift Memory or Accumulator Right		|n,z,c		| 6502	|
+| LSR	  |LSR A |Logical Shift Memory or Accumulator Right		|n,z,c		| 6502	|
 | MVN	  |	 |Block Move Negative					|none		| 65816 |
 | MVP	  |	 |Block Move Positive					|none		| 65816 |
 | NOP	  |	 |No Operation						|none		| 6502	|
 | ORA	  |	 |OR Accumulator with Memory				|n,z		| 6502	|
 | PEA	  |	 |Push Effective Absolute Address			|none		| 6502	|
 | PEI	  |	 |Push Effective Indirect Address			|none		| 6502	|
-| PER	  |	 |Push Effective PC Relative Indirect Address		|none		| 6502	|
 | PHA	  |	 |Push Accumulator					|none		| 6502	|
 | PHB	  |	 |Push Data Bank Register				|none		| 65816 |
 | PHD	  |	 |Push Direct Page Register				|none		| 65816 |
@@ -59,8 +70,9 @@
 | PLX	  |	 |Pull Index Register X					|n,z		| 65C02 |
 | PLY	  |	 |Pull Index Register Y					|n,z		| 65C02 |
 | REP	  |	 |Reset Processor Status Bits				|all except b	| 65816 |
-| ROL	  |	 |Rotate Memory or Accumulator Left			|n,z,c		| 6502	|
-| ROR	  |	 |Rotate Memory or Accumulator Right			|n,z,c		| 6502	|
+| RMB	  |	 |Reset (clear) bit number bit# in zero page		|		| only C| 
+| ROL	  |ROL A |Rotate Memory or Accumulator Left			|n,z,c		| 6502	|
+| ROR	  |ROR A |Rotate Memory or Accumulator Right			|n,z,c		| 6502	|
 | RTI	  |	 |Return from Interrupt					|all except b	| 6502	|
 | RTL	  |	 |Return from Subroutine Long				|none		| 65816 |
 | RTS	  |	 |Return from Subroutine				|none		| 6502	|
@@ -69,6 +81,7 @@
 | SED	  |	 |Set Decimal Flag					|d		| 6502	|
 | SEI	  |	 |Set Interrupt Disable Flag				|i		| 6502	|
 | SEP	  |	 |Set Processor Status Bits				|all except b	| 65816 |
+| SMB	  |	 |Set bit number bit# in zero page			|		| only C| 
 | STA	  |	 |Store Accumulator to Memory				|none		| 6502	|
 | STP	  |	 |Stop Processor					|none		| 65816 |
 | STX	  |	 |Store Index Register X to Memory			|none		| 6502	|
@@ -93,8 +106,6 @@
 | XBA	  |	 |Exchange B and A 8-bit Accumulators			|n,z		| 65816 |
 | XCE	  |	 |Exchange Carry and Emulation Flags			|m,b/x,c,e	| 65816 |
 
-
-
 Assembler Example	HEX	Addressing Mode			02	C02	816	Bytes	Cycles
 ADC (dp,X)		61	DP Indexed Indirect,X		x	x	x	2	61,2,4
 ADC sr,S		63	Stack Relative					x	2	41,4
@@ -103,7 +114,7 @@ ADC [dp]		67	DP Indirect Long				x	2	61,2,4
 ADC #const		69	Immediate			x	x	x	217	21,4
 ADC addr		6D	Absolute			x	x	x	3	41,4
 ADC long		6F	Absolute Long					x	4	51,4
-ADC ( dp),Y		71	DP Indirect Indexed, Y		x	x	x	2	51,2,3,4
+ADC (dp),Y		71	DP Indirect Indexed, Y		x	x	x	2	51,2,3,4
 ADC (dp)		72	DP Indirect				x	x	2	51,2,4
 ADC (sr,S),Y		73	SR Indirect Indexed,Y				x	2	71,4
 ADC dp,X		75	DP Indexed,X			x	x	x	2	41,2,4
@@ -173,7 +184,7 @@ CPX addr		EC	Absolute			x	x	x	3	410
 CPY #const		C0	Immediate			x	x	x	219	210
 CPY dp			C4	Direct Page			x	x	x	2	32,10
 CPY addr		CC	Absolute			x	x	x	3	410
-DEC A			3A	Accumulator				x	x	1	2
+DEA			3A	Accumulator				x	x	1	2
 DEC dp			C6	Direct Page			x	x	x	2	52,5
 DEC addr		CE	Absolute			x	x	x	3	65
 DEC dp,X		D6	DP Indexed,X			x	x	x	2	62,5
@@ -195,7 +206,7 @@ EOR [dp],Y		57	DP Indirect Long Indexed, Y			x	2	61,2
 EOR addr,Y		59	Absolute Indexed,Y		x	x	x	3	41,3
 EOR addr,X		5D	Absolute Indexed,X		x	x	x	3	41,3
 EOR long,X		5F	Absolute Long Indexed,X				x	4	51
-INC A			1A	Accumulator				x	x	1	2
+INA			1A	Accumulator				x	x	1	2
 INC dp			E6	Direct Page			x	x	x	2	52,5
 INC addr		EE	Absolute			x	x	x	3	65
 INC dp,X		F6	DP Indexed,X			x	x	x	2	62,5
@@ -353,6 +364,6 @@ WDM			42	n/a						x	2 16	n/a16
 XBA			EB	Implied						x	1	3
 XCE			FB	Implied						x	1	2
 
-<!-- vim: set wrap tabstop=8 shiftwidth=8 softtabstop=8 expandtab : -->
+<!-- vim: set wrap tabstop=8 shiftwidth=8 softtabstop=8 noexpandtab : -->
 <!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
 <!-- vim: set spell spelllang=en_gb : -->
