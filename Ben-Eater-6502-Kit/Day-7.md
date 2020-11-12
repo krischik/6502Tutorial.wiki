@@ -173,10 +173,9 @@ I suspect the failing the power supply fried then chip. It behaves now very stra
 
 You find the full source code with makefiles, project files and everything on GitLab: [6502Tutorial — Arduino/Monitor](https://gitlab.com/krischik/6502Tutorial/-/tree/develop/Arduino/Monitor)
 
-vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
+<!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience -->
+<!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing -->
 
-#VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
-
-vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab :
-vim: set textwidth=0 filetype=markdown foldmethod=marker spell :
-vim: set spell spelllang=en_gb :
+<!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->
+<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
+<!-- vim: set spell spelllang=en_gb : -->

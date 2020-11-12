@@ -20,10 +20,9 @@ I'm also tempted to add an simple disassembler to the monitor program to get som
 
 https://www.youtube.com/watch?v=LnzuMJLZRdU
 
-vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
+<!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience -->
+<!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing -->
 
-#VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
-
-vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab :
-vim: set textwidth=0 filetype=markdown foldmethod=marker spell :
-vim: set spell spelllang=en_gb :
+<!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->
+<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
+<!-- vim: set spell spelllang=en_gb : -->
