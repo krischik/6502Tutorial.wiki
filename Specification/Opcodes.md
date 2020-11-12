@@ -352,3 +352,7 @@ WAI			CB	Implied						x	1	315
 WDM			42	n/a						x	2 16	n/a16
 XBA			EB	Implied						x	1	3
 XCE			FB	Implied						x	1	2
+
+<!-- vim: set wrap tabstop=8 shiftwidth=8 softtabstop=8 expandtab : -->
+<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
+<!-- vim: set spell spelllang=en_gb : -->

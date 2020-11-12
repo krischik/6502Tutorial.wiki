@@ -30,10 +30,13 @@ After attaching the ROM I tested the CPU. The result was as expected: After the 
 
 https://www.youtube.com/watch?v=yl8vPW5hydQ
 
-vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
+-----
 
-#VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
+You find the full source code with makefiles, project files and everything on GitLab: [6502Tutorial — Tools/Create_NOP](https://gitlab.com/krischik/6502Tutorial/-/tree/develop/Tools/Create_NOP)
 
-vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab :
-vim: set textwidth=0 filetype=markdown foldmethod=marker spell :
-vim: set spell spelllang=en_gb :
+<!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience -->
+<!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing -->
+
+<!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->
+<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
+<!-- vim: set spell spelllang=en_gb : -->

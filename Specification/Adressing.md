@@ -103,3 +103,7 @@ Assembler Example	HEX	Addressing Mode	02	C02	816	Bytes
 | sr,S		Stack Relative					|6502	|	2	41
 | sr,S		Stack Relative					|6502	|	2	41,4
 | srcbk,destbk	Block Move					|6502	|	3	13
+
+<!-- vim: set wrap tabstop=8 shiftwidth=8 softtabstop=8 expandtab : -->
+<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
+<!-- vim: set spell spelllang=en_gb : -->

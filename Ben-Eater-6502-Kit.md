@@ -8,11 +8,16 @@
     - [Day 3 – Push Button De-bouncer](Ben-Eater-6502-Kit/Day-3)
     - [Day 4 – Switch De-bouncing](Ben-Eater-6502-Kit/Day-4)
     - [Day 5 – Finishing the clock module](Ben-Eater-6502-Kit/Day-5)
-* CPU
+* CPU (central processing unit)
     - [Day 6 – Link breadboards and attach power rails](Ben-Eater-6502-Kit/Day-6)
     - [Day 7 – CPU Monitor program](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-7)
     - [Day 9 – Start CPU](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-9)
-* ROM
+* ROM (read only memory)
     - [Day 8 – Create a ROM with only NOP operations](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-8)
     - [Day 10 – Attach ROM to CPU](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-10)
+    - [Day 11 – Add reset vectors to ROM](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-11)
+* VIA
 
+<!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->
+<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
+<!-- vim: set spell spelllang=en_gb : -->

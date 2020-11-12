@@ -17,6 +17,7 @@ Welcome to the 6502Tutorial wiki!
   - [Day 8 – Create a ROM with only NOP operations](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-8)
   - [Day 9 – Start CPU](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-9)
   - [Day 10 – Attach ROM to CPU](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-10)
+  - [Day 11 – Add reset vectors to ROM](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-11)
 * [Atari 8bit](Atari 8bit)
   - TBA
 
@@ -25,3 +26,7 @@ Welcome to the 6502Tutorial wiki!
 ![image](uploads/841cf191ffd4bd951e40e56fdfd0a0ce/image.png)
 
 ![1](uploads/5ae69827cdca17ae936e5030378152f8/1.jpeg)
+
+<!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->
+<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
+<!-- vim: set spell spelllang=en_gb : -->
