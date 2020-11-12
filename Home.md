@@ -2,6 +2,10 @@ Welcome to the 6502Tutorial wiki!
 
 # Subpages
 
+* Specifications
+  - [Operation](Specification/Opcodes)
+  - [Adressing Modes](Specification/Adressing)
+
 * [Ben Eater 6502 Kit](Ben-Eater-6502-Kit)
   - [Day 1 – Day one of my journey with the Ben Eater 6502 Kit](Ben-Eater-6502-Kit/Day-1)
   - [Day 2 – A clock module](Ben-Eater-6502-Kit/Day-2)
