@@ -52,6 +52,7 @@ The LEDs from left to right:
 https://www.youtube.com/watch?v=SmQ5K7UQPMM
 
 <!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience -->
+<!-- vintage-computing  computer-science computer-hardware programming  computing vintagecomputing computerhardware computerscience -->
 <!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing -->
 
 <!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->

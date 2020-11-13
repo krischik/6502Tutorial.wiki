@@ -103,7 +103,7 @@ ADC [dp]		67	DP Indirect Long				x	2	61,2,4
 ADC #const		69	Immediate			x	x	x	217	21,4
 ADC addr		6D	Absolute			x	x	x	3	41,4
 ADC long		6F	Absolute Long					x	4	51,4
-ADC ( dp),Y		71	DP Indirect Indexed, Y		x	x	x	2	51,2,3,4
+ADC (dp),Y		71	DP Indirect Indexed, Y		x	x	x	2	51,2,3,4
 ADC (dp)		72	DP Indirect				x	x	2	51,2,4
 ADC (sr,S),Y		73	SR Indirect Indexed,Y				x	2	71,4
 ADC dp,X		75	DP Indexed,X			x	x	x	2	41,2,4
