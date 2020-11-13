@@ -31,6 +31,7 @@ Added the CPU.</center>
 I added the CPU and wire up all the mandatory CPU pins.  Including the reset button. And then the power supply died and everything went black. I hope non of the chips where damaged. It will take a few days until the new power supply arrives.
 
 <!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience -->
+<!-- vintage-computing  computer-science computer-hardware programming  computing vintagecomputing computerhardware computerscience -->
 <!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing -->
 
 <!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->
