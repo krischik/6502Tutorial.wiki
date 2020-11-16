@@ -1,4 +1,5 @@
-# Ben Eater 6502 Kit — Day 12 – VIA (Versatile-Interface-Adapter)
+# Ben Eater 6502 Kit — Day 12 – Add VIA (Versatile-Interface-Adapter)
+
 ![1.jpeg](https://files.peakd.com/file/peakd-hive/krischik/kHSYpCOP-1.jpeg)
 
 In order for something happen a computer need some kind input and output. For 65C02 the best choice of I/O is the 65C22 VIA (Versatile-Interface-Adapter). It offers parallel, serial I/O, timer and IRQ management.
