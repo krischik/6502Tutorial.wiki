@@ -28,6 +28,8 @@ Attached the Arduino</center>
 
 After attaching the ROM I tested the CPU. The result was as expected: After the reset sequence the CPU started execution at EAEA₁₆ as described in the video.
 
+-----
+
 https://www.youtube.com/watch?v=yl8vPW5hydQ
 
 -----
