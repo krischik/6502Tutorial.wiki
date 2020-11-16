@@ -25,6 +25,7 @@ https://www.youtube.com/watch?v=WCwJNnx36Rk
 ![3 Kopie.jpeg](https://files.steempeak.com/file/steempeak/krischik/X4KA65gJ-320Kopie.jpeg)
 
 <!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience -->
+<!-- vintage-computing  computer-science computer-hardware programming  computing vintagecomputing computerhardware computerscience -->
 <!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing -->
 
 <!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->

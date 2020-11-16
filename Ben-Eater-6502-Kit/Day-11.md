@@ -83,7 +83,12 @@ Write the ROM image
 Test using the Arduino
 
 -----
-ou find the full source code with [makefiles](https://gitlab.com/krischik/6502Tutorial/-/blob/develop/Tools/Create_Reset/Makefile), [project files](https://gitlab.com/krischik/6502Tutorial/-/blob/develop/Tools/Create_Reset/Create_Reset.gpr) and [source](https://gitlab.com/krischik/6502Tutorial/-/blob/develop/Tools/Create_Reset/src/main/ada/Create_Reset.adb) on GitLab: [6502Tutorial — Tools/Create_Reset](https://gitlab.com/krischik/6502Tutorial/-/tree/develop/Tools/Create_Reset)
+
+https://www.youtube.com/watch?v=yl8vPW5hydQ
+
+-----
+
+You find the full source code with [makefiles](https://gitlab.com/krischik/6502Tutorial/-/blob/develop/Tools/Create_Reset/Makefile), [project files](https://gitlab.com/krischik/6502Tutorial/-/blob/develop/Tools/Create_Reset/Create_Reset.gpr) and [source](https://gitlab.com/krischik/6502Tutorial/-/blob/develop/Tools/Create_Reset/src/main/ada/Create_Reset.adb) on GitLab: [6502Tutorial — Tools/Create_Reset](https://gitlab.com/krischik/6502Tutorial/-/tree/develop/Tools/Create_Reset)
 
 <!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience -->
 <!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing -->
