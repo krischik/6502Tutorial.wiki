@@ -7,7 +7,7 @@ In order for something happen a computer need some kind input and output. For 65
 <center>![3.jpeg](https://files.peakd.com/file/peakd-hive/krischik/PAMvAhpL-3.jpeg)
 Add 65C22 VIA and most of it's control lines</center>
 
-Compared to the video you might notice the 2ⁿᵈ integrated circuit. This is the 74LS21 2×4 AND gates. Ben Eater has reserved 8kb of memory for the VIA. I think that's a bit much as the VIA only needs 16 bytes. I have decided to do the project in hard mode and try to get the VIA memory usage below one page (256 bytes). That's the what both the Atari 800 and C64 used for there I/O chips. 
+Compared to the video you might notice the 2ⁿᵈ integrated circuit. This is the 74LS21 2×4 AND gates. Ben Eater has reserved 8kb of memory for the VIA. I think that's a bit much as the VIA only needs 16 bytes. I have decided to do the project in hard mode and try to get the VIA memory usage below one page (256 bytes). That's the what both the Atari 800 and C64 used for there I/O chips.
 
 <center>![4.jpeg](https://files.peakd.com/file/peakd-hive/krischik/KCaOAYGf-4.jpeg)
 Add the 4 register select lines and the first two LED</center>
@@ -110,7 +110,7 @@ You might noticed that I have added a white marker to the EEPROM. At one time I 
 <center>![5.jpeg](https://files.peakd.com/file/peakd-hive/krischik/sGxVzPRe-5.jpeg)
 Everything black</center>
 
-And nothing happens. I guess I need to add the Arduino for debugging. Since memory management and the generation of the of the chip select signals are the most likely reason I updated the Monitor program to show the status of the two chip select signals. 
+And nothing happens. I guess I need to add the Arduino for debugging. Since memory management and the generation of the of the chip select signals are the most likely reason I updated the Monitor program to show the status of the two chip select signals.
 
 ```Cpp
 #include <USBAPI.h>
