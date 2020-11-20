@@ -1,20 +1,24 @@
 
-|	 | Available on       |
-|--------|--------------------|
-| 6502	 | 6502		      |
-| 60C02  | 6502, 60C02	      |
-| only C | 60C02	      |
-| 65816  | 6502, 60C02, 65816 |
+## CPU variants
+
+It should be noted that not all instruction are available on all CPUs.
+
+|	 | Available on				|
+|--------|--------------------------------------|
+| 6502	 | 6502					|
+| 60C02  | 6502, 60C02				|
+| R	 | R-60C02 and newer WDC-60C02		|
+| WDC	 | only WDC-60C02 and WDC-65816		|
+| 65816  | 6502, 60C02, 65816			|
 
 
 |mnemonic |Alias | Description						|Flags affected | CPU	|
 |---------|------|------------------------------------------------------|---------------|-------|
-  PER	  |	 |Push Effective PC Relative Indirect Address		|none		| 6502	|
 | ADC	  |	 |Add With Carry					|n,v,z,c	| 6502	|
 | AND	  |	 |AND Accumulator With Memory				|n,z		| 6502	|
 | ASL	  |ASL A |Accumulator or Memory Shift Left			|n,z,c		| 6502	|
-| BBR	  |	 |Branch on Bit in zero page Reset			|		| only C| 
-| BBS	  |	 |Branch on Bit in zero page Set			|		| only C| 
+| BBR	  |BBR#	 |Branch on Bit in zero page Reset			|		| R     |
+| BBS	  |BBR#	 |Branch on Bit in zero page Set			|		| R     |
 | BCC	  |BLT	 |Branch if Carry Clear					|none		| 6502	|
 | BCS	  |BGE	 |Branch if Carry Set					|none		| 6502	|
 | BEQ	  |	 |Branch if Equal					|none		| 6502	|
@@ -56,6 +60,7 @@
 | ORA	  |	 |OR Accumulator with Memory				|n,z		| 6502	|
 | PEA	  |	 |Push Effective Absolute Address			|none		| 6502	|
 | PEI	  |	 |Push Effective Indirect Address			|none		| 6502	|
+| PER	  |	 |Push Effective PC Relative Indirect Address		|none		| 6502	|
 | PHA	  |	 |Push Accumulator					|none		| 6502	|
 | PHB	  |	 |Push Data Bank Register				|none		| 65816 |
 | PHD	  |	 |Push Direct Page Register				|none		| 65816 |
@@ -70,7 +75,7 @@
 | PLX	  |	 |Pull Index Register X					|n,z		| 65C02 |
 | PLY	  |	 |Pull Index Register Y					|n,z		| 65C02 |
 | REP	  |	 |Reset Processor Status Bits				|all except b	| 65816 |
-| RMB	  |	 |Reset (clear) bit number bit# in zero page		|		| only C| 
+| RMB	  |RMO#	 |Reset (clear) bit number bit# in zero page		|		| R     |
 | ROL	  |ROL A |Rotate Memory or Accumulator Left			|n,z,c		| 6502	|
 | ROR	  |ROR A |Rotate Memory or Accumulator Right			|n,z,c		| 6502	|
 | RTI	  |	 |Return from Interrupt					|all except b	| 6502	|
@@ -81,9 +86,9 @@
 | SED	  |	 |Set Decimal Flag					|d		| 6502	|
 | SEI	  |	 |Set Interrupt Disable Flag				|i		| 6502	|
 | SEP	  |	 |Set Processor Status Bits				|all except b	| 65816 |
-| SMB	  |	 |Set bit number bit# in zero page			|		| only C| 
+| SMB	  |RMB#	 |Set bit number bit# in zero page			|		| R     |
 | STA	  |	 |Store Accumulator to Memory				|none		| 6502	|
-| STP	  |	 |Stop Processor					|none		| 65816 |
+| STP	  |	 |Stop Processor					|none		| WDC   |
 | STX	  |	 |Store Index Register X to Memory			|none		| 6502	|
 | STY	  |	 |Store Index Register Y to Memory			|none		| 6502	|
 | STZ	  |	 |Store Zero to Memory					|none		| 65C02 |
@@ -101,7 +106,7 @@
 | TXY	  |	 |Transfer Index Register X to Index Register Y		|n,z		| 65816 |
 | TYA	  |	 |Transfer Index Register Y to Accumulator		|n,z		| 6502	|
 | TYX	  |	 |Transfer Index Register Y to Index Register X		|n,z		| 6502	|
-| WAI	  |	 |Wait for Interrupt					|none		| 65C02 |
+| WAI	  |	 |Wait for Interrupt					|none		| WDC   |
 | WDM	  |	 |Reserved for Future Expansion				|none		| 65816 |
 | XBA	  |	 |Exchange B and A 8-bit Accumulators			|n,z		| 65816 |
 | XCE	  |	 |Exchange Carry and Emulation Flags			|m,b/x,c,e	| 65816 |
@@ -317,7 +322,7 @@ SBC long,X		FF	Absolute Long Indexed,X				x	4	51,4
 SEC			38	Implied				x	x	x	1	2
 SED			F8	Implied				x	x	x	1	2
 SEI			78	Implied				x	x	x	1	2
-SEP			E2	Immediate					x	2	3
+SEP #const		E2	Immediate					x	2	3
 STA (dp,X)		81	DP Indexed Indirect,X		x	x	x	2	61,2
 STA sr,S		83	Stack Relative					x	2	41
 STA dp			85	Direct Page			x	x	x	2	31,2
@@ -360,7 +365,7 @@ TXY			9B	Implied						x	1	2
 TYA			98	Implied				x	x	x	1	2
 TYX			BB	Implied						x	1	2
 WAI			CB	Implied						x	1	315
-WDM			42	n/a						x	2 16	n/a16
+WDM			42	Implied						x	2 16	n/a16
 XBA			EB	Implied						x	1	3
 XCE			FB	Implied						x	1	2
 
