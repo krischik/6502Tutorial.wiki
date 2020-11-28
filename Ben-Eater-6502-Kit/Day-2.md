@@ -39,6 +39,13 @@ A close up.</center>
 
 That was quick and very easy. Just the brown connector isn't perfect.
 
-vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
+-----
 
-#VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
+https://www.youtube.com/watch?v=81BgFhm2vz8
+
+<!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience -->
+<!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing -->
+
+<!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->
+<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
+<!-- vim: set spell spelllang=en_gb : -->

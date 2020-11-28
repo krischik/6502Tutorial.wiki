@@ -1,6 +1,6 @@
 # Ben Eater 6502 Kit — Day 7 – CPU Monitor program
 
-One of the advantages of the WD![2.jpeg](https://files.steempeak.com/file/steempeak/krischik/Xs2nOi7k-2.jpeg)
+![2.jpeg](https://files.steempeak.com/file/steempeak/krischik/Xs2nOi7k-2.jpeg)
 
 One of the advantages of the WDC60C02 is the fully static design. This makes it possible to stop the CPU clock at any time without the CPU loosing its status. You can then restart the clock and the CPU continues where it left off. This enables us to monitor the CPU execution using and Arduino Mega 2560.
 
@@ -10,7 +10,7 @@ The Arduino is programmed in C++ and Ben Eater show a very simple monitor progra
 
 Of course since it's C++ I could not help but encapsulating some of the logic inside a class. That C++ doesn't have the variable length array (VLA) feature from C is a bit of a disappointment.
 
-Anyway, the the improved and potentially over engineered version of the monitor application.
+Anyway, the improved and potentially over engineered version of the monitor application.
 
 ```cpp
 /**
@@ -171,12 +171,14 @@ Monitor output.</center>
 
 I suspect the failing the power supply fried then chip. It behaves now very strangely.
 
+-----
+
 You find the full source code with makefiles, project files and everything on GitLab: [6502Tutorial — Arduino/Monitor](https://gitlab.com/krischik/6502Tutorial/-/tree/develop/Arduino/Monitor)
 
-vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience
+<!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware computerscience -->
+<!-- vintage-computing  computer-science computer-hardware programming  computing vintagecomputing computerhardware computerscience -->
+<!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Computing -->
 
-#VintageComputing #Programming #ComputerHardware #ComputerScience #Computing
-
-vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab :
-vim: set textwidth=0 filetype=markdown foldmethod=marker spell :
-vim: set spell spelllang=en_gb :
+<!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->
+<!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
+<!-- vim: set spell spelllang=en_gb : -->
