@@ -271,38 +271,38 @@ It should be noted that not all instruction are available on all CPUs.
 | FF	| SBC long,X		|Absolute Long Indexed,X	|65816 |	4|
 
 
-| 0F    | BBR0 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| 1F    | BBR1 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |      
-| 2F    | BBR2 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| 3F    | BBR3 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| 4F    | BBR4 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| 5F    | BBR5 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| 6F    | BBR6 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| 7F    | BBR7 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| 8F    | BBS0 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| 9F    | BBS1 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| AF    | BBS2 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| BF    | BBS3 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| CF    | BBS4 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| DF    | BBS5 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| EF    | BBS6 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| FF    | BBS7 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |     
-| 07    | RMB0 zp               | bit in zero page				 | R	 | 2 |     
-| 17    | RMB1 zp               | bit in zero page				 | R	 | 2 |     
-| 27    | RMB2 zp               | bit in zero page				 | R	 | 2 |     
-| 37    | RMB3 zp               | bit in zero page				 | R	 | 2 |     
-| 47    | RMB4 zp               | bit in zero page				 | R	 | 2 |     
-| 57    | RMB5 zp               | bit in zero page				 | R	 | 2 |     
-| 67    | RMB6 zp               | bit in zero page				 | R	 | 2 |     
-| 77    | RMB7 zp               | bit in zero page				 | R	 | 2 |     
-| 87    | SMB0 zp               | bit in zero page				 | R	 | 2 |     
-| 97    | SMB1 zp               | bit in zero page				 | R	 | 2 |     
-| A7    | SMB2 zp               | bit in zero page				 | R	 | 2 |     
-| B7    | SMB3 zp               | bit in zero page				 | R	 | 2 |     
-| C7    | SMB4 zp               | bit in zero page				 | R	 | 2 |     
-| D7    | SMB5 zp               | bit in zero page				 | R	 | 2 |     
-| E7    | SMB6 zp               | bit in zero page				 | R	 | 2 |     
-| F7    | SMB7 zp               | bit in zero page				 | R	 | 2 |     
+| 0F    | BBR0 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 1F    | BBR1 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 2F    | BBR2 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 3F    | BBR3 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 4F    | BBR4 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 5F    | BBR5 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 6F    | BBR6 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 7F    | BBR7 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 8F    | BBS0 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 9F    | BBS1 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| AF    | BBS2 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| BF    | BBS3 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| CF    | BBS4 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| DF    | BBS5 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| EF    | BBS6 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| FF    | BBS7 zp,rel           | bit in zero page and Program Counter Relative | R	 | 3 |
+| 07    | RMB0 zp               | bit in zero page				 | R	 | 2 |
+| 17    | RMB1 zp               | bit in zero page				 | R	 | 2 |
+| 27    | RMB2 zp               | bit in zero page				 | R	 | 2 |
+| 37    | RMB3 zp               | bit in zero page				 | R	 | 2 |
+| 47    | RMB4 zp               | bit in zero page				 | R	 | 2 |
+| 57    | RMB5 zp               | bit in zero page				 | R	 | 2 |
+| 67    | RMB6 zp               | bit in zero page				 | R	 | 2 |
+| 77    | RMB7 zp               | bit in zero page				 | R	 | 2 |
+| 87    | SMB0 zp               | bit in zero page				 | R	 | 2 |
+| 97    | SMB1 zp               | bit in zero page				 | R	 | 2 |
+| A7    | SMB2 zp               | bit in zero page				 | R	 | 2 |
+| B7    | SMB3 zp               | bit in zero page				 | R	 | 2 |
+| C7    | SMB4 zp               | bit in zero page				 | R	 | 2 |
+| D7    | SMB5 zp               | bit in zero page				 | R	 | 2 |
+| E7    | SMB6 zp               | bit in zero page				 | R	 | 2 |
+| F7    | SMB7 zp               | bit in zero page				 | R	 | 2 |
 
 <!-- vim: set wrap tabstop=8 shiftwidth=8 softtabstop=8 noexpandtab : -->
 <!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->

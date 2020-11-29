@@ -1,10 +1,10 @@
-# Ben Eater 6502 Kit — Day 15 – Using a look to make the Hello World more compact!
+# Ben Eater 6502 Kit — Day 15 – Using a loop to make the Hello World more compact!
 
 ![1.jpeg](https://files.peakd.com/file/peakd-hive/krischik/z5tdrEAW-1.jpeg)
 
 The first version of the Hello World program in bare metal 65C02 assembler was 342 bytes long. That's quite a lot for such a simple assembler program. We can certainly do better. Since the RAM is not yet fitted subroutines are not yet an option.  But we can do loops:
 
-```asm
+```a65
 .pc02
 .listbytes  16
 .pagelength 66

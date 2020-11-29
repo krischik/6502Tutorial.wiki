@@ -1,8 +1,8 @@
-# Ben Eater 6502 Kit — Day 13 – Macro Assembler 
+# Ben Eater 6502 Kit — Day 13 – Macro Assembler
 
 ![2.jpeg](https://files.peakd.com/file/peakd-hive/krischik/tg6dDLfe-2.jpeg)
 
-Up until now programming was done in hex code. Which is quite cumbersome and error prone. It's time to switch to more powerful tools. But first I have to repair EEPROM. I pulled the chip out a little to enthusiastically. 
+Up until now programming was done in hex code. Which is quite cumbersome and error prone. It's time to switch to more powerful tools. But first I have to repair EEPROM. I pulled the chip out a little to enthusiastically.
 
 <center>![1.jpeg](https://files.peakd.com/file/peakd-hive/krischik/t4pqqf3f-1.jpeg)
 Lost one of it's feed</center>
@@ -51,7 +51,7 @@ Note that only the ROM and BRKINFO are written to the output file.
 
 In return for the little extra work you get a powerful macro assembler and even a C compiler. But I won't use the latter. Using a macro assembler I can save myself code duplication. Which is not yet a problem right now but will be in future. So here the totally over engineered macro assembler code:
 
-```asm
+```a65
 ORB     =     $7F00
 DDRB     =     $7F02
 

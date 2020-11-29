@@ -15,7 +15,7 @@ Connect the chip select.</center>
 <center>![4.jpeg](https://files.peakd.com/file/peakd-hive/krischik/IXxOzAtG-4.jpeg)
 Connect the first address bus line</center>
 
-The placement of the address lines on the AT28C256 is rather chaotic. 
+The placement of the address lines on the AT28C256 is rather chaotic.
 
 <center>![6.jpeg](https://files.peakd.com/file/peakd-hive/krischik/tSRXne26-6.jpeg)
 Finished with the address lines</center>

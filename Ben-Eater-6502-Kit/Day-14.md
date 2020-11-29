@@ -25,7 +25,7 @@ Thanks to the macro assembler the source code is a lot shorter then the version 
 
 ![7.jpeg](https://files.peakd.com/file/peakd-hive/krischik/53Vwv948-7.jpeg)
 
-```asm
+```a65
 .listbytes  16
 .pagelength 66
 .case     +
@@ -148,7 +148,7 @@ Do_IRQ:     RTI
 .word     Do_NMI
 .word     Do_RES
 .word     Do_IRQ
-``` 
+```
 
 ![8.jpeg](https://files.peakd.com/file/peakd-hive/krischik/1kBJkMg1-8.jpeg)
 ![9.jpeg](https://files.peakd.com/file/peakd-hive/krischik/AILtx5GS-9.jpeg)
