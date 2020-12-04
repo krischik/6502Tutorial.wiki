@@ -4,7 +4,7 @@
 
 Now we have some RAM we have stack and can use subroutines to make the program more compact. I already used macros and include files so I can just rewrite the macros and both programs, the one with repeated calls and the one with a loop, will benefit from just one change:
 
-```a65
+```asm_ca65
 .scope      LCD
 
 E           =           %10000000

@@ -4,7 +4,7 @@
 
 The first version of the Hello World program in bare metal 65C02 assembler was 342 bytes long. That's quite a lot for such a simple assembler program. We can certainly do better. Since the RAM is not yet fitted subroutines are not yet an option.  But we can do loops:
 
-```a65
+```asm_ca65
 .pc02
 .listbytes  16
 .pagelength 66
