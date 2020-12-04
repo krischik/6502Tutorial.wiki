@@ -42,10 +42,6 @@ Everything done.</center>
 
 https://www.youtube.com/watch?v=i_wrxBdXTgM
 
------
-
-https://www.youtube.com/watch?v=i_wrxBdXTgM
-
 <!-- vintage-computing palnet stem programming computing computer-hardware computer-science vintagecomputing computerhardware -->
 <!-- #VintageComputing #Programming #ComputerHardware #ComputerScience #Assembler -->
 
