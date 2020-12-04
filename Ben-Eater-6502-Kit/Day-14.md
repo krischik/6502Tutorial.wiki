@@ -25,7 +25,7 @@ Thanks to the macro assembler the source code is a lot shorter then the version 
 
 ![7.jpeg](https://files.peakd.com/file/peakd-hive/krischik/53Vwv948-7.jpeg)
 
-```a65
+```asm_ca65
 .listbytes  16
 .pagelength 66
 .case     +

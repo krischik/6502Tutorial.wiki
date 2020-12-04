@@ -14,7 +14,7 @@ Jumper cable</center>
 
 I have ordered a switch to be places where the jumper cable is currently for even more convenient switching. Next an update of the software is needed as the computer is now a lot faster than the display clear operation. And for all other operation it's right at the border. Best to add a busy check to all display operations:
 
-```a65
+```asm_ca65
 ;;
 ;   Wait for instruction to finish
 ;

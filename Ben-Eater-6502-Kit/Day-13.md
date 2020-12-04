@@ -51,7 +51,7 @@ Note that only the ROM and BRKINFO are written to the output file.
 
 In return for the little extra work you get a powerful macro assembler and even a C compiler. But I won't use the latter. Using a macro assembler I can save myself code duplication. Which is not yet a problem right now but will be in future. So here the totally over engineered macro assembler code:
 
-```a65
+```asm_ca65
 ORB     =     $7F00
 DDRB     =     $7F02
 
