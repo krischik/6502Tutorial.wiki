@@ -1,5 +1,7 @@
 # Ben Eater 6502 Kit — Day 20 – Print decimal number
 
+![2.jpeg](https://images.blurt.buzz/DQmYKf2XYp2pHc9RwM8VNBQcUgMKzZJsKHXLV3YnwV8dfPY/2.jpeg)
+
 The ordered spare parts have arrive and not a minute too late. The poor EEPROM looks pretty beaten:
 
 ![5.jpeg](https://files.peakd.com/file/peakd-hive/krischik/hLxuVdjY-5.jpeg)

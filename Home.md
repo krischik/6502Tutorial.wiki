@@ -32,6 +32,9 @@ Welcome to the 6502Tutorial wiki!
     * Crystal oscillator
         - [Day 18 – Add disassembler to monitor](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-18)
         - [Day 19 – Add crystal oscillator](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-19)
+    * Interrupts
+        - [Day 20 – Print decimal number](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-20)
+        - [Day 21 – NMI Interrupt](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-21)
 * [Atari 8bit](Atari 8bit)
   - TBA
 
