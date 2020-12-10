@@ -35,6 +35,7 @@ Welcome to the 6502Tutorial wiki!
     * Interrupts
         - [Day 20 – Print decimal number](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-20)
         - [Day 21 – NMI Interrupt](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-21)
+        - [Day 21 – IRQ Interrupt](https://gitlab.com/krischik/6502Tutorial/-/wikis/Ben-Eater-6502-Kit/Day-22)
 * [Atari 8bit](Atari 8bit)
   - TBA
 
