@@ -1,4 +1,4 @@
-## 6502, 65C02. 65816 Specifications
+# 6502, 65C02. 65816 Specifications
 
 * [Addressing modes](Specification/Addressing)
 * [Instructions](Specification/Instructions)
