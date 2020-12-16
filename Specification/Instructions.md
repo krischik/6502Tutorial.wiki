@@ -1,18 +1,5 @@
 # 6502, 65C02, 65816 instruction set.
 
-## CPU variants
-
-It should be noted that not all instruction are available on all CPUs.
-
-|	 | Available on				|
-|--------|--------------------------------------|
-| 6502	 | 6502					|
-| 60C02  | 6502, 60C02				|
-| R	 | R-60C02 and newer WDC-60C02		|
-| WDC	 | only WDC-60C02 and WDC-65816		|
-| 65816  | 6502, 60C02, 65816			|
-
-
 |mnemonic | Alias | Description						|Flags affected | CPU	|
 |---------|-------|-----------------------------------------------------|---------------|-------|
 | ADC	  |	  | Add With Carry					| n,v,z,c	| 6502	|
