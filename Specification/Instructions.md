@@ -1,5 +1,7 @@
 # 6502, 65C02, 65816 instruction set.
 
+Sorted alphabetically
+
 |mnemonic | Alias | Description						|Flags affected | CPU	|
 |---------|-------|-----------------------------------------------------|---------------|-------|
 | ADC	  |	  | Add With Carry					| n,v,z,c	| 6502	|
