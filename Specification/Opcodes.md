@@ -1,3 +1,4 @@
+# 65C02 and 65816 opcodes.
 
 ## CPU variants
 
@@ -10,6 +11,8 @@ It should be noted that not all instruction are available on all CPUs.
 | R	 | R-60C02 and newer WDC-60C02		|
 | WDC	 | only WDC-60C02 and WDC-65816		|
 | 65816  | 6502, 60C02, 65816			|
+
+## Opcodes
 
 | HEX	| Assembler Example	|Addressing Mode		|CPU   | Bytes   |
 |-------|-----------------------|-------------------------------|-----:|--------:|
