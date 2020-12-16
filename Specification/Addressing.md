@@ -1,4 +1,6 @@
-# Addressing Modes
+# 6502, 65C02, 65816 addressing modes
+
+Sorted alphabetically.
 
 | mnemonic	| Alias		| Description					| CPU	| Bytes |
 |---------------|---------------|-----------------------------------------------|-------|-------|
