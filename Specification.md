@@ -6,7 +6,7 @@
 
 ## CPU variants
 
-There are several variants of the 6502 CPU. We 
+There are several variants of the 6502 CPU. The following abbreviations are used to specify compatibility:  
 
 | Variant | Available on		 				|
 |--------:|:------------------------------------------------------------|
