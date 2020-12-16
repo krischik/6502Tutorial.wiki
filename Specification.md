@@ -8,13 +8,13 @@
 
 There are several variants of the 6502 CPU. We 
 
-| Variant | Available on		 |
-|--------:|:-----------------------------|
-| 6502	  | 6502			 |
-| 60C02   | 6502, 60C02			 |
-| R	  | R-60C02 and newer WDC-60C02	 |
-| WDC	  | only WDC-60C02 and WDC-65816 |
-| 65816   | 6502, 60C02, 65816		 |
+| Variant | Available on		 					|
+|--------:|:----------------------------------------------------------------|
+| 6502	  | 6502			 					|
+| 60C02   | 6502, 60C02								|
+| R	  | Rockwell 60C02 and newer Western Design Center 60C02		|
+| WDC	  | only Western Design Center 60C02 and Western Design Center 65816 |
+| 65816   | 6502, 60C02, 65816		 					|
 
 <!-- vim: set wrap tabstop=8 shiftwidth=4 softtabstop=4 expandtab : -->
 <!-- vim: set textwidth=0 filetype=markdown foldmethod=marker spell : -->
