@@ -3,7 +3,7 @@
 Sorted alphabetically
 
 |mnemonic | Alias | Description						|Flags affected | CPU	|
-|---------|-------|-----------------------------------------------------|---------------|-------|
+|:--------|:------|-----------------------------------------------------|:--------------|------:|
 | ADC	  |	  | Add With Carry					| n,v,z,c	| 6502	|
 | AND	  |	  | AND Accumulator With Memory				| n,z		| 6502	|
 | ASL	  | ASL A | Accumulator or Memory Shift Left			| n,z,c		| 6502	|
@@ -18,7 +18,7 @@ Sorted alphabetically
 | BPL	  |	  | Branch if Plus					| none		| 6502	|
 | BRA	  |	  | Branch Always					| none		| 65C02 |
 | BRK	  |	  | Break						| b,d,i		| 6502	|
-| BRL	  |	  | Branch Long Always					| none		| 65816 |
+| BRL	  | BRA	  | Branch Long Always					| none		| 65816 |
 | BVC	  |	  | Branch if Overflow Clear				| none		| 6502	|
 | BVS	  |	  | Branch if Overflow Set				| none		| 6502	|
 | CLC	  |	  | Clear Carry						| c		| 6502	|
@@ -78,7 +78,7 @@ Sorted alphabetically
 | SED	  |	  | Set Decimal Flag					| d		| 6502	|
 | SEI	  |	  | Set Interrupt Disable Flag				| i		| 6502	|
 | SEP	  |	  | Set Processor Status Bits				| all except b	| 65816 |
-| SMB	  | RMB#  | Set bit number bit# in zero page			| none		| R	|
+| SMB	  | SMB#  | Set bit number bit# in zero page			| none		| R	|
 | STA	  |	  | Store Accumulator to Memory				| none		| 6502	|
 | STP	  |	  | Stop Processor					| none		| WDC   |
 | STX	  |	  | Store Index Register X to Memory			| none		| 6502	|
