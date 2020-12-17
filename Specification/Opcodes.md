@@ -4,7 +4,7 @@ Sorted by hex code. Note that the Rockwell bit test opcodes are not available on
 
 | HEX	| Assembler Example	| Instruction		| Addressing Mode		| CPU   | Bytes	 |
 |------:|:----------------------|:----------------------|:------------------------------|------:|-------:|
-| 00	| BRK			| Break			| Stack/Interrupt		|  6502 |	2|
+| 00	| `BRK`			| Break			| Stack/Interrupt		|  6502 |	2|
 | 01	| ORA (dp,X)		| OR Accumulator	| DP Indexed Indirect,X		|  6502 |	2|
 | 02	| COP const		| Co-Processor Enable	| Stack/Interrupt		| 65816 |	2|
 | 03	| ORA sr,S		| OR Accumulator	| Stack Relative		| 65816 |	2|
